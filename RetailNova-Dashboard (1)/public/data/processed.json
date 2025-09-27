@@ -1,0 +1,8 @@
+{
+  "churn": {
+    "empresa": [],
+    "summary": {
+      "recency_threshold_days": null
+    }
+  }
+}
